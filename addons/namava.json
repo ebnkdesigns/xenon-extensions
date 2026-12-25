@@ -12,6 +12,7 @@
   "zoom": 1.0,
   "cursorMode": "off",
   "icon": "fa-solid fa-clapperboard",
+  "iconUrl": "../assets/namava.svg",
   "tier": "freemium",
   "tags": [
     "freemium",

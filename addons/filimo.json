@@ -12,6 +12,7 @@
   "zoom": 1.0,
   "cursorMode": "off",
   "icon": "fa-solid fa-film",
+  "iconUrl": "../assets/filimo.svg",
   "tier": "freemium",
   "tags": [
     "freemium",

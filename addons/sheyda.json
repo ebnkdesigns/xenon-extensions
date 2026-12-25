@@ -12,6 +12,7 @@
   "zoom": 1.0,
   "cursorMode": "off",
   "icon": "fa-solid fa-video",
+  "iconUrl": "../assets/sheyda.svg",
   "tier": "paid",
   "tags": [
     "paid",
@@ -40,11 +41,11 @@
   "updatedAt": "2026-12-25",
   "notes": "Dedicated TV interface. Requires an active Sheyda subscription to stream.",
   "theme": {
-    "bg": "linear-gradient(145deg, #78330f 0%, #361707 100%)",
-    "fg": "#fff1e8",
-    "sub": "#f5c2a3",
-    "chipBg": "#ffdac4",
-    "chipFg": "#451b06",
-    "ring": "#ff9e66"
+    "bg": "linear-gradient(145deg, #43217c 0%, #1d0e38 100%)",
+    "fg": "#f5f0ff",
+    "sub": "#cbb8fa",
+    "chipBg": "#efe8ff",
+    "chipFg": "#301463",
+    "ring": "#a78bfa"
   }
 }

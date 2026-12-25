@@ -12,6 +12,7 @@
   "zoom": 1.0,
   "cursorMode": "off",
   "icon": "fa-solid fa-ticket",
+  "iconUrl": "../assets/filmnet.svg",
   "tier": "paid",
   "tags": [
     "paid",
@@ -43,7 +44,7 @@
     "bg": "linear-gradient(145deg, #751822 0%, #300a0e 100%)",
     "fg": "#ffecee",
     "sub": "#f7b5bc",
-    "chipBg": "#ffd1d6",
+    "chipBg": "#ffe8ec",
     "chipFg": "#4d0b13",
     "ring": "#ff6b7a"
   }

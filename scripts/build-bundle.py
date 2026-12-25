@@ -73,7 +73,7 @@ def validate_addon(path: Path, data: dict) -> dict:
 
     tags = normalize_tags(data.get("tags"), kind=kind, cursor_mode=cursor_mode, tier=tier or None)
 
-    return {
+    entry = {
         "id": str(data["id"]),
         "name": str(data["name"]),
         "kind": kind,
@@ -86,6 +86,10 @@ def validate_addon(path: Path, data: dict) -> dict:
         "requiresAccount": bool(data.get("requiresAccount", False)),
         "description": str(data.get("description") or data.get("sub") or ""),
     }
+    if data.get("iconUrl"):
+        raw_icon = str(data["iconUrl"])
+        entry["iconUrl"] = raw_icon.lstrip("./").replace("../", "") if raw_icon.startswith("../") else raw_icon
+    return entry
 
 
 def validate_plugin(path: Path, data: dict) -> dict:
