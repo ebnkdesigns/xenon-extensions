@@ -1,0 +1,20 @@
+{
+  "type": "addon",
+  "id": "catflix",
+  "name": "Catflix",
+  "sub": "Nine lives of binge-watching",
+  "kind": "tv",
+  "version": "1.0.0",
+  "url": "https://catflix.mov/tv",
+  "zoom": 1.0,
+  "cursorMode": "outside-tv",
+  "icon": "cat-head",
+  "theme": {
+    "bg": "linear-gradient(145deg, #6e2d45 0%, #441b2c 100%)",
+    "fg": "#ffe9f0",
+    "sub": "#f6bfd1",
+    "chipBg": "#ffd9e3",
+    "chipFg": "#4b1429",
+    "ring": "#ffd9e3"
+  }
+}

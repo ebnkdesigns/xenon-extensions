@@ -1,0 +1,50 @@
+{
+  "type": "bundle",
+  "id": "ebnkdesigns.default-bundle",
+  "name": "Xenon Extensions Bundle",
+  "version": "1.0.0",
+  "description": "Default collection of TV addons and Xenon+ player plugins.",
+  "addons": [
+    {
+      "id": "catflix",
+      "name": "Catflix",
+      "kind": "tv",
+      "url": "addons/catflix.json",
+      "description": "Nine lives of binge-watching"
+    },
+    {
+      "id": "atlantic",
+      "name": "Atlantic",
+      "kind": "tv",
+      "url": "addons/atlantic.json",
+      "description": "All bets on movie night"
+    },
+    {
+      "id": "cuebox",
+      "name": "CueBox",
+      "kind": "page",
+      "url": "addons/cuebox.json",
+      "description": "Your box of imagination"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "vidarium",
+      "name": "Vidarium",
+      "url": "plugins/vidarium.json",
+      "description": "Movies, series, and anime player"
+    },
+    {
+      "id": "vidy",
+      "name": "Vidy",
+      "url": "plugins/vidy.json",
+      "description": "Movies, series, and anime player"
+    },
+    {
+      "id": "cinelite",
+      "name": "CineLite",
+      "url": "plugins/cinelite.json",
+      "description": "Movies and series player"
+    }
+  ]
+}

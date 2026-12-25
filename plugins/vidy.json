@@ -1,0 +1,17 @@
+{
+  "type": "plugin",
+  "id": "vidy",
+  "name": "Vidy",
+  "version": "1.0.0",
+  "origins": [
+    "https://www.vidy.st",
+    "https://vidy.st"
+  ],
+  "allow": "encrypted-media; autoplay *; fullscreen *",
+  "protocol": "json-v1",
+  "supportsAnime": true,
+  "movie": "https://www.vidy.st/movie/{tmdbId}?color={color}&autoplay=true&nextEpisode=false&episodeSelector=true&autoplayNextEpisode=false",
+  "tv": "https://www.vidy.st/tv/{tmdbId}/{season}/{episode}?color={color}&autoplay=true&nextEpisode=false&episodeSelector=true&autoplayNextEpisode=false",
+  "anime": "https://www.vidy.st/anime/{anilistId}/{episode}?color={color}&autoplay=true&nextEpisode=false&episodeSelector=true&autoplayNextEpisode=false",
+  "progressParam": "progress"
+}

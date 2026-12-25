@@ -1,0 +1,14 @@
+{
+  "type": "plugin",
+  "id": "cinelite",
+  "name": "CineLite",
+  "version": "1.0.0",
+  "origins": [
+    "https://embed.cinelite.st"
+  ],
+  "allow": "autoplay *; fullscreen *; encrypted-media; picture-in-picture",
+  "protocol": "none",
+  "supportsAnime": false,
+  "movie": "https://embed.cinelite.st/movie/{tmdbId}",
+  "tv": "https://embed.cinelite.st/tv/{tmdbId}/{season}/{episode}"
+}

@@ -1,0 +1,20 @@
+{
+  "type": "addon",
+  "id": "atlantic",
+  "name": "Atlantic",
+  "sub": "All bets on movie night",
+  "kind": "tv",
+  "version": "1.0.0",
+  "url": "https://atlantic.bz/tv",
+  "zoom": 1.0,
+  "cursorMode": "outside-tv",
+  "icon": "fa-solid fa-water",
+  "theme": {
+    "bg": "linear-gradient(145deg, #323c7a 0%, #1d234d 100%)",
+    "fg": "#eaedff",
+    "sub": "#bcc4f5",
+    "chipBg": "#d9e0ff",
+    "chipFg": "#141942",
+    "ring": "#cbd4ff"
+  }
+}

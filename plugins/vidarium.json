@@ -1,0 +1,17 @@
+{
+  "type": "plugin",
+  "id": "vidarium",
+  "name": "Vidarium",
+  "version": "1.0.0",
+  "origins": [
+    "https://vidarium.st",
+    "https://www.vidarium.st"
+  ],
+  "allow": "autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write",
+  "protocol": "event-v1",
+  "supportsAnime": true,
+  "movie": "https://vidarium.st/embed/movie/{tmdbId}?color={color}&autoplay=1&autonext=0",
+  "tv": "https://vidarium.st/embed/tv/{tmdbId}/{season}/{episode}?color={color}&autoplay=1&autonext=0",
+  "anime": "https://vidarium.st/embed/anime/{anilistId}/{episode}?color={color}&autoplay=1&autonext=0",
+  "progressParam": "t"
+}
