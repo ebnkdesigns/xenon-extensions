@@ -41,11 +41,11 @@
   "updatedAt": "2026-12-25",
   "notes": "Dedicated TV interface. Select titles are free; a Filimo subscription unlocks the full catalog.",
   "theme": {
-    "bg": "linear-gradient(145deg, #594a0c 0%, #241f09 100%)",
-    "fg": "#fffbe0",
-    "sub": "#f7e98a",
-    "chipBg": "#f9ef3d",
-    "chipFg": "#1f1b05",
-    "ring": "#f9ef3d"
+    "bg": "linear-gradient(145deg, #6b4809 0%, #2b1d05 100%)",
+    "fg": "#fff7e6",
+    "sub": "#ffd98a",
+    "chipBg": "#fcaf16",
+    "chipFg": "#1a1100",
+    "ring": "#fcaf16"
   }
 }
