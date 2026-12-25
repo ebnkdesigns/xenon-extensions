@@ -1,0 +1,50 @@
+{
+  "type": "addon",
+  "id": "filmnet",
+  "name": "Filmnet",
+  "sub": "Movies & exclusives on the big screen",
+  "description": "Filmnet TV web app for Persian movies, series, and exclusive releases. Requires a Filmnet subscription.",
+  "kind": "tv",
+  "version": "1.0.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://filmnet.ir/",
+  "url": "https://tv.filmnet.ir/",
+  "zoom": 1.0,
+  "cursorMode": "off",
+  "icon": "fa-solid fa-ticket",
+  "tier": "paid",
+  "tags": [
+    "paid",
+    "tv support",
+    "movies",
+    "series",
+    "persian"
+  ],
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "regions": [
+    "IR",
+    "global"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "tv-layout",
+    "remote-dpad",
+    "persian-dub",
+    "subtitles"
+  ],
+  "requiresAccount": true,
+  "updatedAt": "2026-12-25",
+  "notes": "Dedicated TV interface. Requires an active Filmnet subscription to stream.",
+  "theme": {
+    "bg": "linear-gradient(145deg, #751822 0%, #300a0e 100%)",
+    "fg": "#ffecee",
+    "sub": "#f7b5bc",
+    "chipBg": "#ffd1d6",
+    "chipFg": "#4d0b13",
+    "ring": "#ff6b7a"
+  }
+}

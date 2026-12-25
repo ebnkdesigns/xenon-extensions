@@ -3,12 +3,37 @@
   "id": "catflix",
   "name": "Catflix",
   "sub": "Nine lives of binge-watching",
+  "description": "TV-friendly streaming portal with remote navigation. Cursor enables automatically outside /tv/.",
   "kind": "tv",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://catflix.mov/tv",
   "url": "https://catflix.mov/tv",
   "zoom": 1.0,
   "cursorMode": "outside-tv",
   "icon": "cat-head",
+  "tier": "free",
+  "tags": [
+    "free",
+    "tv support",
+    "movies",
+    "series"
+  ],
+  "languages": [
+    "en"
+  ],
+  "regions": [
+    "global"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "tv-layout",
+    "remote-dpad"
+  ],
+  "requiresAccount": false,
+  "updatedAt": "2026-12-25",
+  "notes": "Uses native TV navigation under /tv/. Cursor turns on automatically if you navigate away from /tv/.",
   "theme": {
     "bg": "linear-gradient(145deg, #6e2d45 0%, #441b2c 100%)",
     "fg": "#ffe9f0",

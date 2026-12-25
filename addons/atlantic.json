@@ -3,12 +3,37 @@
   "id": "atlantic",
   "name": "Atlantic",
   "sub": "All bets on movie night",
+  "description": "TV-friendly streaming portal built for the remote. Cursor enables automatically outside /tv/.",
   "kind": "tv",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://atlantic.bz/tv",
   "url": "https://atlantic.bz/tv",
   "zoom": 1.0,
   "cursorMode": "outside-tv",
   "icon": "fa-solid fa-water",
+  "tier": "free",
+  "tags": [
+    "free",
+    "tv support",
+    "movies",
+    "series"
+  ],
+  "languages": [
+    "en"
+  ],
+  "regions": [
+    "global"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "tv-layout",
+    "remote-dpad"
+  ],
+  "requiresAccount": false,
+  "updatedAt": "2026-12-25",
+  "notes": "Uses native TV navigation under /tv/. Cursor turns on automatically if you navigate away from /tv/.",
   "theme": {
     "bg": "linear-gradient(145deg, #323c7a 0%, #1d234d 100%)",
     "fg": "#eaedff",

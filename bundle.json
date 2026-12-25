@@ -2,49 +2,215 @@
   "type": "bundle",
   "id": "ebnkdesigns.default-bundle",
   "name": "Xenon Extensions Bundle",
-  "version": "1.0.0",
-  "description": "Default collection of TV addons and Xenon+ player plugins.",
+  "version": "1.1.0",
+  "updatedAt": "2026-12-25",
+  "description": "Community collection of TV addons, web portals, and Xenon+ player plugins.",
   "addons": [
     {
       "id": "catflix",
       "name": "Catflix",
       "kind": "tv",
+      "version": "1.1.0",
       "url": "addons/catflix.json",
-      "description": "Nine lives of binge-watching"
+      "cursorMode": "outside-tv",
+      "tier": "free",
+      "tags": [
+        "free",
+        "tv support",
+        "movies",
+        "series"
+      ],
+      "languages": [
+        "en"
+      ],
+      "requiresAccount": false,
+      "description": "TV-friendly streaming portal with remote navigation. Cursor enables automatically outside /tv/."
     },
     {
       "id": "atlantic",
       "name": "Atlantic",
       "kind": "tv",
+      "version": "1.1.0",
       "url": "addons/atlantic.json",
-      "description": "All bets on movie night"
+      "cursorMode": "outside-tv",
+      "tier": "free",
+      "tags": [
+        "free",
+        "tv support",
+        "movies",
+        "series"
+      ],
+      "languages": [
+        "en"
+      ],
+      "requiresAccount": false,
+      "description": "TV-friendly streaming portal built for the remote. Cursor enables automatically outside /tv/."
     },
     {
       "id": "cuebox",
       "name": "CueBox",
       "kind": "page",
+      "version": "1.1.0",
       "url": "addons/cuebox.json",
-      "description": "Your box of imagination"
+      "cursorMode": "on",
+      "tier": "free",
+      "tags": [
+        "free",
+        "uses cursor",
+        "movies",
+        "series",
+        "anime"
+      ],
+      "languages": [
+        "en"
+      ],
+      "requiresAccount": false,
+      "description": "Desktop-style streaming site opened at 130% zoom with the remote cursor enabled by default."
+    },
+    {
+      "id": "filimo",
+      "name": "Filimo",
+      "kind": "tv",
+      "version": "1.0.0",
+      "url": "addons/filimo.json",
+      "cursorMode": "off",
+      "tier": "freemium",
+      "tags": [
+        "freemium",
+        "tv support",
+        "movies",
+        "series",
+        "persian"
+      ],
+      "languages": [
+        "fa",
+        "en"
+      ],
+      "requiresAccount": true,
+      "description": "Filimo TV web app for Persian and dubbed/subtitled movies and series. Subscription required for full catalog."
+    },
+    {
+      "id": "namava",
+      "name": "Namava",
+      "kind": "tv",
+      "version": "1.0.0",
+      "url": "addons/namava.json",
+      "cursorMode": "off",
+      "tier": "freemium",
+      "tags": [
+        "freemium",
+        "tv support",
+        "movies",
+        "series",
+        "persian"
+      ],
+      "languages": [
+        "fa",
+        "en"
+      ],
+      "requiresAccount": true,
+      "description": "Namava TV web app for Iranian originals, dubbed cinema, and series. Subscription required for full catalog."
+    },
+    {
+      "id": "filmnet",
+      "name": "Filmnet",
+      "kind": "tv",
+      "version": "1.0.0",
+      "url": "addons/filmnet.json",
+      "cursorMode": "off",
+      "tier": "paid",
+      "tags": [
+        "paid",
+        "tv support",
+        "movies",
+        "series",
+        "persian"
+      ],
+      "languages": [
+        "fa",
+        "en"
+      ],
+      "requiresAccount": true,
+      "description": "Filmnet TV web app for Persian movies, series, and exclusive releases. Requires a Filmnet subscription."
+    },
+    {
+      "id": "sheyda",
+      "name": "Sheyda",
+      "kind": "tv",
+      "version": "1.0.0",
+      "url": "addons/sheyda.json",
+      "cursorMode": "off",
+      "tier": "paid",
+      "tags": [
+        "paid",
+        "tv support",
+        "movies",
+        "series",
+        "persian"
+      ],
+      "languages": [
+        "fa",
+        "en"
+      ],
+      "requiresAccount": true,
+      "description": "Sheyda TV web app for exclusive Iranian series and cinema. Requires a Sheyda subscription."
     }
   ],
   "plugins": [
     {
       "id": "vidarium",
       "name": "Vidarium",
+      "version": "1.1.0",
       "url": "plugins/vidarium.json",
-      "description": "Movies, series, and anime player"
+      "tier": "free",
+      "tags": [
+        "free",
+        "movies",
+        "series",
+        "anime",
+        "resume"
+      ],
+      "supportsAnime": true,
+      "languages": [
+        "en"
+      ],
+      "description": "Movies, series, and anime embed player with playback events and resume support."
     },
     {
       "id": "vidy",
       "name": "Vidy",
+      "version": "1.1.0",
       "url": "plugins/vidy.json",
-      "description": "Movies, series, and anime player"
+      "tier": "free",
+      "tags": [
+        "free",
+        "movies",
+        "series",
+        "anime",
+        "resume"
+      ],
+      "supportsAnime": true,
+      "languages": [
+        "en"
+      ],
+      "description": "Movies, series, and anime embed player with JSON progress events and episode selector."
     },
     {
       "id": "cinelite",
       "name": "CineLite",
+      "version": "1.1.0",
       "url": "plugins/cinelite.json",
-      "description": "Movies and series player"
+      "tier": "free",
+      "tags": [
+        "free",
+        "movies",
+        "series"
+      ],
+      "supportsAnime": false,
+      "languages": [
+        "en"
+      ],
+      "description": "Lightweight movies and series embed player."
     }
   ]
 }

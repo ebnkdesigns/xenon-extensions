@@ -2,7 +2,10 @@
   "type": "plugin",
   "id": "vidy",
   "name": "Vidy",
-  "version": "1.0.0",
+  "description": "Movies, series, and anime embed player with JSON progress events and episode selector.",
+  "version": "1.1.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://www.vidy.st",
   "origins": [
     "https://www.vidy.st",
     "https://vidy.st"
@@ -13,5 +16,27 @@
   "movie": "https://www.vidy.st/movie/{tmdbId}?color={color}&autoplay=true&nextEpisode=false&episodeSelector=true&autoplayNextEpisode=false",
   "tv": "https://www.vidy.st/tv/{tmdbId}/{season}/{episode}?color={color}&autoplay=true&nextEpisode=false&episodeSelector=true&autoplayNextEpisode=false",
   "anime": "https://www.vidy.st/anime/{anilistId}/{episode}?color={color}&autoplay=true&nextEpisode=false&episodeSelector=true&autoplayNextEpisode=false",
-  "progressParam": "progress"
+  "progressParam": "progress",
+  "tier": "free",
+  "tags": [
+    "free",
+    "movies",
+    "series",
+    "anime",
+    "resume"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "anime",
+    "progress-sync",
+    "episode-selector",
+    "theme-color",
+    "autoplay"
+  ],
+  "languages": [
+    "en"
+  ],
+  "updatedAt": "2026-12-25",
+  "notes": "Supports json-v1 player events and timestamp resume via ?progress=."
 }

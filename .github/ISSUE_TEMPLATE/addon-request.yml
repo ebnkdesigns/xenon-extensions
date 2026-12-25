@@ -1,0 +1,67 @@
+name: Addon Request
+description: Request a new TV portal or web page addon for the Xenon bundle
+title: "[Addon] "
+labels: ["addon-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Request a new **addon** (TV portal or web page) for **Project Xenon**.
+        If you want to submit the JSON yourself, read [GUIDE.md](../../GUIDE.md) and open a pull request adding `addons/<id>.json` — `bundle.json` updates automatically.
+
+  - type: input
+    id: name
+    attributes:
+      label: Site name
+      placeholder: Example TV
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Launch URL
+      description: Prefer the dedicated `/tv` URL if one exists.
+      placeholder: https://tv.example.com/
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Does it have a TV / remote interface?
+      options:
+        - TV support (D-pad friendly)
+        - Web page (needs cursor)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Pricing model
+      options:
+        - free
+        - freemium
+        - paid
+    validations:
+      required: true
+
+  - type: input
+    id: languages
+    attributes:
+      label: Languages / regions
+      placeholder: en, fa (global / IR)
+
+  - type: input
+    id: zoom
+    attributes:
+      label: Recommended zoom (optional)
+      description: Default is `1.0`. Desktop pages often look better at `1.2`–`1.4`.
+      placeholder: "1.0"
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra notes (optional)
+      description: Branding colors, whether login is required, or whether cursor should auto-enable outside `/tv/`.

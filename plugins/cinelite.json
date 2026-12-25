@@ -2,7 +2,10 @@
   "type": "plugin",
   "id": "cinelite",
   "name": "CineLite",
-  "version": "1.0.0",
+  "description": "Lightweight movies and series embed player.",
+  "version": "1.1.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://embed.cinelite.st",
   "origins": [
     "https://embed.cinelite.st"
   ],
@@ -10,5 +13,20 @@
   "protocol": "none",
   "supportsAnime": false,
   "movie": "https://embed.cinelite.st/movie/{tmdbId}",
-  "tv": "https://embed.cinelite.st/tv/{tmdbId}/{season}/{episode}"
+  "tv": "https://embed.cinelite.st/tv/{tmdbId}/{season}/{episode}",
+  "tier": "free",
+  "tags": [
+    "free",
+    "movies",
+    "series"
+  ],
+  "features": [
+    "movies",
+    "series"
+  ],
+  "languages": [
+    "en"
+  ],
+  "updatedAt": "2026-12-25",
+  "notes": "Minimal embed player without external postMessage events or anime routes."
 }

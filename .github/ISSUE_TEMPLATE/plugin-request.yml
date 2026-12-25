@@ -1,0 +1,66 @@
+name: Plugin Request
+description: Request a new Xenon+ video player plugin for the Xenon bundle
+title: "[Plugin] "
+labels: ["plugin-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Request a new **Xenon+ player plugin**.
+        To submit it directly, see [GUIDE.md](../../GUIDE.md) and open a pull request adding `plugins/<id>.json` — `bundle.json` updates automatically.
+
+  - type: input
+    id: name
+    attributes:
+      label: Player name
+      placeholder: Example Player
+    validations:
+      required: true
+
+  - type: input
+    id: homepage
+    attributes:
+      label: Docs / homepage URL
+      placeholder: https://player.example.com/docs
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Pricing model
+      options:
+        - free
+        - freemium
+        - paid
+    validations:
+      required: true
+
+  - type: textarea
+    id: routes
+    attributes:
+      label: Embed URL templates
+      description: Provide movie, TV, and/or anime URL formats using `{tmdbId}`, `{anilistId}`, `{season}`, `{episode}`, `{color}`.
+      placeholder: |
+        movie: https://player.example.com/movie/{tmdbId}
+        tv: https://player.example.com/tv/{tmdbId}/{season}/{episode}
+        anime: https://player.example.com/anime/{anilistId}/{episode}
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: features
+    attributes:
+      label: Supported features
+      options:
+        - label: Movies
+        - label: Series
+        - label: Anime (AniList)
+        - label: Progress / resume events (`postMessage`)
+        - label: Timestamp resume query param
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra notes (optional)
+      description: Links to player event docs, iframe `allow` requirements, or known limitations.

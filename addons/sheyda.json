@@ -1,0 +1,50 @@
+{
+  "type": "addon",
+  "id": "sheyda",
+  "name": "Sheyda",
+  "sub": "Curated Persian series & films",
+  "description": "Sheyda TV web app for exclusive Iranian series and cinema. Requires a Sheyda subscription.",
+  "kind": "tv",
+  "version": "1.0.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://www.sheyda.com/",
+  "url": "https://tv.sheyda.ir/",
+  "zoom": 1.0,
+  "cursorMode": "off",
+  "icon": "fa-solid fa-video",
+  "tier": "paid",
+  "tags": [
+    "paid",
+    "tv support",
+    "movies",
+    "series",
+    "persian"
+  ],
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "regions": [
+    "IR",
+    "global"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "tv-layout",
+    "remote-dpad",
+    "persian-dub",
+    "subtitles"
+  ],
+  "requiresAccount": true,
+  "updatedAt": "2026-12-25",
+  "notes": "Dedicated TV interface. Requires an active Sheyda subscription to stream.",
+  "theme": {
+    "bg": "linear-gradient(145deg, #78330f 0%, #361707 100%)",
+    "fg": "#fff1e8",
+    "sub": "#f5c2a3",
+    "chipBg": "#ffdac4",
+    "chipFg": "#451b06",
+    "ring": "#ff9e66"
+  }
+}

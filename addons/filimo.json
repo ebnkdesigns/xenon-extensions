@@ -1,0 +1,50 @@
+{
+  "type": "addon",
+  "id": "filimo",
+  "name": "Filimo",
+  "sub": "Iranian & world cinema, TV-ready",
+  "description": "Filimo TV web app for Persian and dubbed/subtitled movies and series. Subscription required for full catalog.",
+  "kind": "tv",
+  "version": "1.0.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://www.filimo.com/",
+  "url": "https://tv.filimo.com/",
+  "zoom": 1.0,
+  "cursorMode": "off",
+  "icon": "fa-solid fa-film",
+  "tier": "freemium",
+  "tags": [
+    "freemium",
+    "tv support",
+    "movies",
+    "series",
+    "persian"
+  ],
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "regions": [
+    "IR",
+    "global"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "tv-layout",
+    "remote-dpad",
+    "persian-dub",
+    "subtitles"
+  ],
+  "requiresAccount": true,
+  "updatedAt": "2026-12-25",
+  "notes": "Dedicated TV interface. Select titles are free; a Filimo subscription unlocks the full catalog.",
+  "theme": {
+    "bg": "linear-gradient(145deg, #594a0c 0%, #241f09 100%)",
+    "fg": "#fffbe0",
+    "sub": "#f7e98a",
+    "chipBg": "#f9ef3d",
+    "chipFg": "#1f1b05",
+    "ring": "#f9ef3d"
+  }
+}

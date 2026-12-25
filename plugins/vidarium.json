@@ -2,7 +2,10 @@
   "type": "plugin",
   "id": "vidarium",
   "name": "Vidarium",
-  "version": "1.0.0",
+  "description": "Movies, series, and anime embed player with playback events and resume support.",
+  "version": "1.1.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://vidarium.st",
   "origins": [
     "https://vidarium.st",
     "https://www.vidarium.st"
@@ -13,5 +16,26 @@
   "movie": "https://vidarium.st/embed/movie/{tmdbId}?color={color}&autoplay=1&autonext=0",
   "tv": "https://vidarium.st/embed/tv/{tmdbId}/{season}/{episode}?color={color}&autoplay=1&autonext=0",
   "anime": "https://vidarium.st/embed/anime/{anilistId}/{episode}?color={color}&autoplay=1&autonext=0",
-  "progressParam": "t"
+  "progressParam": "t",
+  "tier": "free",
+  "tags": [
+    "free",
+    "movies",
+    "series",
+    "anime",
+    "resume"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "anime",
+    "progress-sync",
+    "theme-color",
+    "autoplay"
+  ],
+  "languages": [
+    "en"
+  ],
+  "updatedAt": "2026-12-25",
+  "notes": "Supports event-v1 postMessage commands and timestamp resume via ?t=."
 }

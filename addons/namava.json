@@ -1,0 +1,50 @@
+{
+  "type": "addon",
+  "id": "namava",
+  "name": "Namava",
+  "sub": "Persian originals & global hits",
+  "description": "Namava TV web app for Iranian originals, dubbed cinema, and series. Subscription required for full catalog.",
+  "kind": "tv",
+  "version": "1.0.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://www.namava.ir/",
+  "url": "https://tv.namava.ir/",
+  "zoom": 1.0,
+  "cursorMode": "off",
+  "icon": "fa-solid fa-clapperboard",
+  "tier": "freemium",
+  "tags": [
+    "freemium",
+    "tv support",
+    "movies",
+    "series",
+    "persian"
+  ],
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "regions": [
+    "IR",
+    "global"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "tv-layout",
+    "remote-dpad",
+    "persian-dub",
+    "subtitles"
+  ],
+  "requiresAccount": true,
+  "updatedAt": "2026-12-25",
+  "notes": "Dedicated TV interface. Includes select free content; a Namava subscription unlocks exclusives.",
+  "theme": {
+    "bg": "linear-gradient(145deg, #1b3b6f 0%, #0d1d3a 100%)",
+    "fg": "#edf4ff",
+    "sub": "#a8c6f7",
+    "chipBg": "#cfe2ff",
+    "chipFg": "#0c2247",
+    "ring": "#6ea8ff"
+  }
+}

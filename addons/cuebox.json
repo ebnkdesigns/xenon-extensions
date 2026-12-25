@@ -3,12 +3,38 @@
   "id": "cuebox",
   "name": "CueBox",
   "sub": "Your box of imagination",
+  "description": "Desktop-style streaming site opened at 130% zoom with the remote cursor enabled by default.",
   "kind": "page",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "author": "ebnkdesigns",
+  "homepage": "https://cuebox.tv/",
   "url": "https://cuebox.tv/",
   "zoom": 1.3,
   "cursorMode": "on",
   "icon": "fa-solid fa-cube",
+  "tier": "free",
+  "tags": [
+    "free",
+    "uses cursor",
+    "movies",
+    "series",
+    "anime"
+  ],
+  "languages": [
+    "en"
+  ],
+  "regions": [
+    "global"
+  ],
+  "features": [
+    "movies",
+    "series",
+    "anime",
+    "zoom-130"
+  ],
+  "requiresAccount": false,
+  "updatedAt": "2026-12-25",
+  "notes": "Not a dedicated TV UI. Use the remote D-pad cursor to point and click; press Green to toggle cursor.",
   "theme": {
     "bg": "linear-gradient(145deg, #1b5e3c 0%, #0e3824 100%)",
     "fg": "#e6fff2",
