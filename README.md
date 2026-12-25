@@ -34,7 +34,7 @@ Choose whichever addons and plugins you want — tags in the picker tell you whi
 
 ## Create Your Own or Request One
 
-- **Authoring Guide:** Read **[GUIDE.md](GUIDE.md)** to learn how to create addons, plugins, and custom bundles.
+- **Authoring Guide:** Read **[GUIDE.md](https://github.com/ebnkdesigns/project-xenon/blob/main/GUIDE.md)** in the Project Xenon repository to learn how to create addons, plugins, and custom bundles.
 - **Auto-bundle script:** Run `python3 scripts/build-bundle.py` after adding or editing files in `addons/` or `plugins/`. GitHub Actions (`.github/workflows/update-bundle.yml`) also validates and rebuilds `bundle.json` automatically on every push.
 - **Request an Addon:** [Open an addon request](https://github.com/ebnkdesigns/xenon-extensions/issues/new?template=addon-request.yml)
 - **Request a Plugin:** [Open a plugin request](https://github.com/ebnkdesigns/xenon-extensions/issues/new?template=plugin-request.yml)

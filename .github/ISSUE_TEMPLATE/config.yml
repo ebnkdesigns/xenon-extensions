@@ -4,5 +4,5 @@ contact_links:
     url: https://github.com/ebnkdesigns/project-xenon/issues
     about: Bugs or feature requests for the Samsung TV app itself.
   - name: Extension Authoring Guide
-    url: https://github.com/ebnkdesigns/xenon-extensions/blob/main/GUIDE.md
+    url: https://github.com/ebnkdesigns/project-xenon/blob/main/GUIDE.md
     about: Learn how to create addons, plugins, and bundles.
