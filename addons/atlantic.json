@@ -34,12 +34,5 @@
   "requiresAccount": false,
   "updatedAt": "2026-12-25",
   "notes": "Uses native TV navigation under /tv/. Cursor turns on automatically if you navigate away from /tv/.",
-  "theme": {
-    "bg": "linear-gradient(145deg, #323c7a 0%, #1d234d 100%)",
-    "fg": "#eaedff",
-    "sub": "#bcc4f5",
-    "chipBg": "#d9e0ff",
-    "chipFg": "#141942",
-    "ring": "#cbd4ff"
-  }
+  "color": "#5c70e6"
 }

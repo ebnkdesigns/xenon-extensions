@@ -89,6 +89,8 @@ def validate_addon(path: Path, data: dict) -> dict:
     if data.get("iconUrl"):
         raw_icon = str(data["iconUrl"])
         entry["iconUrl"] = raw_icon.lstrip("./").replace("../", "") if raw_icon.startswith("../") else raw_icon
+    if data.get("color"):
+        entry["color"] = str(data["color"]).strip().lower()
     return entry
 
 

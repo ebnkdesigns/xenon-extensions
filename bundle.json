@@ -24,7 +24,8 @@
         "en"
       ],
       "requiresAccount": false,
-      "description": "TV-friendly streaming portal with remote navigation. Cursor enables automatically outside /tv/."
+      "description": "TV-friendly streaming portal with remote navigation. Cursor enables automatically outside /tv/.",
+      "color": "#d64d7f"
     },
     {
       "id": "atlantic",
@@ -44,7 +45,8 @@
         "en"
       ],
       "requiresAccount": false,
-      "description": "TV-friendly streaming portal built for the remote. Cursor enables automatically outside /tv/."
+      "description": "TV-friendly streaming portal built for the remote. Cursor enables automatically outside /tv/.",
+      "color": "#5c70e6"
     },
     {
       "id": "cuebox",
@@ -65,7 +67,8 @@
         "en"
       ],
       "requiresAccount": false,
-      "description": "Desktop-style streaming site opened at 130% zoom with the remote cursor enabled by default."
+      "description": "Desktop-style streaming site opened at 130% zoom with the remote cursor enabled by default.",
+      "color": "#26a868"
     },
     {
       "id": "filimo",
@@ -88,7 +91,8 @@
       ],
       "requiresAccount": true,
       "description": "Filimo TV web app for Persian and dubbed/subtitled movies and series. Subscription required for full catalog.",
-      "iconUrl": "assets/filimo.svg"
+      "iconUrl": "assets/filimo.svg",
+      "color": "#fcaf16"
     },
     {
       "id": "namava",
@@ -111,7 +115,8 @@
       ],
       "requiresAccount": true,
       "description": "Namava TV web app for Iranian originals, dubbed cinema, and series. Subscription required for full catalog.",
-      "iconUrl": "assets/namava.svg"
+      "iconUrl": "assets/namava.svg",
+      "color": "#1993ff"
     },
     {
       "id": "filmnet",
@@ -134,7 +139,8 @@
       ],
       "requiresAccount": true,
       "description": "Filmnet TV web app for Persian movies, series, and exclusive releases. Requires a Filmnet subscription.",
-      "iconUrl": "assets/filmnet.svg"
+      "iconUrl": "assets/filmnet.svg",
+      "color": "#d32b4e"
     },
     {
       "id": "sheyda",
@@ -157,7 +163,8 @@
       ],
       "requiresAccount": true,
       "description": "Sheyda TV web app for exclusive Iranian series and cinema. Requires a Sheyda subscription.",
-      "iconUrl": "assets/sheyda.svg"
+      "iconUrl": "assets/sheyda.svg",
+      "color": "#8b5cf6"
     }
   ],
   "plugins": [

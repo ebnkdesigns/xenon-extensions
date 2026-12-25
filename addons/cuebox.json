@@ -35,12 +35,5 @@
   "requiresAccount": false,
   "updatedAt": "2026-12-25",
   "notes": "Not a dedicated TV UI. Use the remote D-pad cursor to point and click; press Green to toggle cursor.",
-  "theme": {
-    "bg": "linear-gradient(145deg, #1b5e3c 0%, #0e3824 100%)",
-    "fg": "#e6fff2",
-    "sub": "#a6e6c3",
-    "chipBg": "#bdf5d6",
-    "chipFg": "#09301c",
-    "ring": "#6ef0ad"
-  }
+  "color": "#26a868"
 }
