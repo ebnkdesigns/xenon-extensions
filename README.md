@@ -1,13 +1,13 @@
 # Xenon Extensions
 
-Bundle of **addons** (TV & web portals) and **plugins** (**Xenon+** video players) for [Project Xenon](https://github.com/ebnkdesigns/project-xenon).
+Bundle of **addons** (TV & web portals) and **plugins** (**Xenon+** video players) for [Project Xenon](https://github.com/QuarkLabsHQ/project-xenon).
 
 ## Install in Xenon
 
 Open **Addons & Plugins** in Xenon and paste:
 
 ```text
-https://raw.githubusercontent.com/ebnkdesigns/xenon-extensions/main/bundle.json
+https://raw.githubusercontent.com/QuarkLabsHQ/xenon-extensions/main/bundle.json
 ```
 
 Choose whichever addons and plugins you want — tags in the picker tell you which ones are `free`, `freemium`, `paid`, `tv support`, or `uses cursor`.
@@ -34,10 +34,10 @@ Choose whichever addons and plugins you want — tags in the picker tell you whi
 
 ## Create Your Own or Request One
 
-- **Authoring Guide:** Read **[GUIDE.md](https://github.com/ebnkdesigns/project-xenon/blob/main/GUIDE.md)** in the Project Xenon repository to learn how to create addons, plugins, and custom bundles.
+- **Authoring Guide:** Read **[GUIDE.md](https://github.com/QuarkLabsHQ/project-xenon/blob/main/GUIDE.md)** in the Project Xenon repository to learn how to create addons, plugins, and custom bundles.
 - **Auto-bundle script:** Run `python3 scripts/build-bundle.py` after adding or editing files in `addons/` or `plugins/`. GitHub Actions (`.github/workflows/update-bundle.yml`) also validates and rebuilds `bundle.json` automatically on every push.
-- **Request an Addon:** [Open an addon request](https://github.com/ebnkdesigns/xenon-extensions/issues/new?template=addon-request.yml)
-- **Request a Plugin:** [Open a plugin request](https://github.com/ebnkdesigns/xenon-extensions/issues/new?template=plugin-request.yml)
+- **Request an Addon:** [Open an addon request](https://github.com/QuarkLabsHQ/xenon-extensions/issues/new?template=addon-request.yml)
+- **Request a Plugin:** [Open a plugin request](https://github.com/QuarkLabsHQ/xenon-extensions/issues/new?template=plugin-request.yml)
 
 ## Credits
 

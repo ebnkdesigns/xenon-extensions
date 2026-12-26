@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Request a new **addon** (TV portal or web page) for **Project Xenon**.
-        If you want to submit the JSON yourself, read [GUIDE.md](https://github.com/ebnkdesigns/project-xenon/blob/main/GUIDE.md) and open a pull request adding `addons/<id>.json` — `bundle.json` updates automatically.
+        If you want to submit the JSON yourself, read [GUIDE.md](https://github.com/QuarkLabsHQ/project-xenon/blob/main/GUIDE.md) and open a pull request adding `addons/<id>.json` — `bundle.json` updates automatically.
 
   - type: input
     id: name

@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Project Xenon App Issues
-    url: https://github.com/ebnkdesigns/project-xenon/issues
+    url: https://github.com/QuarkLabsHQ/project-xenon/issues
     about: Bugs or feature requests for the Samsung TV app itself.
   - name: Extension Authoring Guide
-    url: https://github.com/ebnkdesigns/project-xenon/blob/main/GUIDE.md
+    url: https://github.com/QuarkLabsHQ/project-xenon/blob/main/GUIDE.md
     about: Learn how to create addons, plugins, and bundles.

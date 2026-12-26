@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Request a new **Xenon+ player plugin**.
-        To submit it directly, see [GUIDE.md](https://github.com/ebnkdesigns/project-xenon/blob/main/GUIDE.md) and open a pull request adding `plugins/<id>.json` — `bundle.json` updates automatically.
+        To submit it directly, see [GUIDE.md](https://github.com/QuarkLabsHQ/project-xenon/blob/main/GUIDE.md) and open a pull request adding `plugins/<id>.json` — `bundle.json` updates automatically.
 
   - type: input
     id: name
